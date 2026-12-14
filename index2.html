@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adil ❤️ Saira | Walima Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0f1f16;color:#fff;overflow:hidden;height:100vh}
+.gold{color:#d4af6a}
+.script{font-family:'Great Vibes',cursive}
+#envelope-screen{position:fixed;inset:0;background:radial-gradient(circle at top,#1e3a2a,#0f1f16);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:10;transition:opacity .8s, visibility .8s;padding:20px;text-align:center}
+#envelope-screen.hide{opacity:0;visibility:hidden}
+.envelope{width:320px;height:210px;background:#d4af6a;position:relative;border-radius:10px;cursor:pointer;box-shadow:0 25px 50px rgba(0,0,0,.5);animation:float 2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.flap{position:absolute;top:0;left:0;width:100%;height:115px;background:#c9a45c;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:2;border-radius:10px 10px 0 0}
+.envelope.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;top:98px;left:50%;transform:translateX(-50%);width:58px;height:58px;background:#8a2a2a;color:#fff;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:26px;z-index:3;box-shadow:0 0 0 4px #d4af6a;font-family:'Great Vibes',cursive}
+.letter{position:absolute;top:12px;left:12px;right:12px;bottom:12px;background:#fdf6e3;color:#222;border-radius:8px;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:transform .8s;z-index:1;padding:10px}
+.envelope.open .letter{transform:translateY(-95px)}
+.tap{margin-top:42px;letter-spacing:3px;font-size:12px;color:#d4af6a;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.3}}
+#main{height:100vh;overflow-y:auto;text-align:center;padding:35px 20px 50px;background:radial-gradient(circle at top,#1e3a2a 0%,#0f1f16 70%);display:none}
+#main.show{display:block}
+.names{font-size:68px;line-height:1.05;color:#fdf6e3;margin-top:12px}
+.names span{color:#d4af6a}
+.divider{width:130px;height:1px;background:#d4af6a;margin:24px auto;position:relative}
+.divider::after{content:"♥";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:#0f1f16;padding:0 10px;color:#d4af6a}
+.date{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:4px}
+.btn{display:inline-block;margin-top:22px;background:#d4af6a;color:#0f1f16;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:600;letter-spacing:1px}
+.count{display:flex;justify-content:center;gap:12px;margin-top:28px}
+.box{background:#1a2f23;border:1px solid #d4af6a44;padding:18px 8px;border-radius:16px;width:76px}
+.box b{font-size:28px;color:#d4af6a;display:block}
+.box span{font-size:10px;letter-spacing:2px}
+.card{background:#fdf6e3;color:#222;border-radius:24px;padding:35px 22px;margin:28px auto;max-width:540px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.card h2{font-size:44px;color:#8a6d2b}
+.card p{line-height:1.8;color:#444;margin-top:10px}
+.venue{margin-top:16px;font-weight:600;line-height:1.7;color:#222}
+.parents{font-size:13px;color:#666;margin-top:12px;line-height:1.7}
+@media(max-width:500px){.names{font-size:52px}.date{font-size:20px}.envelope{width:290px}}
+</style>
+</head>
+<body>
+<div id="envelope-screen">
+  <p style="letter-spacing:4px;font-size:11px;color:#d4af6a;margin-bottom:8px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p style="letter-spacing:4px;font-size:11px;color:#d4af6a;margin-bottom:25px">YOU HAVE AN INVITATION</p>
+  <div class="envelope" id="env" onclick="openEnv()">
+    <div class="letter"><p class="script" style="font-size:30px">Adil & Saira</p><p style="font-size:11px;letter-spacing:2px;margin-top:5px">WALIMA INVITATION</p><p style="font-size:10px;letter-spacing:1px;margin-top:5px;color:#888">01 . 01 . 2027</p></div>
+    <div class="flap"></div>
+    <div class="seal">A ♥ S</div>
+  </div>
+  <p class="tap">✦ TAP TO OPEN ✦</p>
+  <p style="margin-top:16px;opacity:.7;font-size:13px">With Love, From Khan Family ❤️</p>
+</div>
+<div id="main">
+  <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p style="letter-spacing:4px;font-size:11px;margin-top:18px">THE WALIMA OF</p>
+  <h1 class="names script">Adil <span>&</span> Saira</h1>
+  <div class="divider"></div>
+  <p class="date">FRIDAY • 01 . JANUARY . 2027</p>
+  <p style="margin-top:10px;opacity:.85">8:00 PM Onwards • Bhiwandi</p>
+  <div class="count">
+    <div class="box"><b id="d">00</b><span>DAYS</span></div>
+    <div class="box"><b id="h">00</b><span>HOURS</span></div>
+    <div class="box"><b id="m">00</b><span>MINS</span></div>
+    <div class="box"><b id="s">00</b><span>SECS</span></div>
+  </div>
+  <div class="card">
+    <h2>Walima Ceremony</h2>
+    <p>Allah ke fazal se aur Buzurgon ki duao se,<br>hum apne pyaare bete ki Walima ki khushi me<br>aapko dawat dete hain.</p>
+    <p class="parents">Adil Khan <span style="color:#888">(S/o Azhar Khan)</span><br>weds<br>Saira Bano <span style="color:#888">(D/o Shamim Akhtar)</span></p>
+    <p class="venue">📍 Shadab Marriage Hall,<br>Baug-e-Firdous, Opp. Allied Petrol Pump,<br>Vanjar Patti Naka, Bhiwandi,<br>Maharashtra - 421302</p>
+    <p style="margin-top:12px;font-weight:600">🕰️ Time: 8:00 PM Onwards<br>🍽️ Dinner to Follow</p>
+    <br>
+    <a href="https://www.google.com/maps/search/?api=1&query=Shadab+Marriage+Hall+Baug-e-Firdous+Vanjar+Patti+Naka+Bhiwandi+Maharashtra+421302" target="_blank" class="btn" style="padding:12px 24px;font-size:14px">📍 Get Location</a>
+  </div>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;line-height:1.6">"And We created you in pairs"<br><span class="gold">- Surah An-Naba 78:8</span></p>
+  <br>
+  <a href="https://wa.me/917709431693?text=Assalamualaikum!%20Main%20Adil%20aur%20Saira%20ke%20Walima%20me%20aaunga%20InshaAllah" class="btn" style="background:#fff;color:#0f1f16">RSVP on WhatsApp - 77094 31693</a>
+  <p style="margin-top:35px;font-size:12px;color:#d4af6a;letter-spacing:2px">MADE WITH ❤️ #AdilWedsSaira<br>1st JANUARY 2027</p>
+</div>
+<script>
+function openEnv(){
+  document.getElementById("env").classList.add("open");
+  setTimeout(()=>{
+    document.getElementById("envelope-screen").classList.add("hide");
+    document.getElementById("main").classList.add("show");
+    document.body.style.overflow="auto";
+  },1000);
+}
+const target = new Date("Jan 1, 2027 20:00:00").getTime();
+setInterval(()=>{
+  const diff = target - new Date().getTime();
+  if(diff<0) return;
+  document.getElementById("d").innerText = Math.floor(diff/(1000*60*60*24));
+  document.getElementById("h").innerText = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("m").innerText = Math.floor((diff%(1000*60*60))/(1000*60));
+  document.getElementById("s").innerText = Math.floor((diff%(1000*60))/1000);
+},1000);
+</script>
+</body>
+</html>
